@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "339650934129",
+    "project_id": "student-portal-adf16",
+    "storage_bucket": "student-portal-adf16.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:339650934129:android:f957fc6bf4cc7ba8bcf2d0",
+        "android_client_info": {
+          "package_name": "com.example.student_firebase_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQy6Xt_HYEHudHuUI6lhx09LrVsFVZFfw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,31 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "student-portal-adf16",
+          "appId": "1:339650934129:android:f957fc6bf4cc7ba8bcf2d0",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "student-portal-adf16",
+          "configurations": {
+            "android": "1:339650934129:android:f957fc6bf4cc7ba8bcf2d0",
+            "ios": "1:339650934129:ios:9cee244d39f8a984bcf2d0",
+            "macos": "1:339650934129:ios:9cee244d39f8a984bcf2d0",
+            "web": "1:339650934129:web:6d6fb63d0e8b65cfbcf2d0",
+            "windows": "1:339650934129:web:2370c0b6c235e57fbcf2d0"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}
